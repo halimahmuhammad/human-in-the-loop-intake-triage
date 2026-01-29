@@ -1,0 +1,26 @@
+[
+  {
+    "id": "REQ-1001",
+    "request_type": "vendor_payment",
+    "amount": 2400,
+    "description": "Pay vendor for nameplates and desk tags",
+    "has_supporting_docs": true,
+    "urgency": "normal"
+  },
+  {
+    "id": "REQ-1002",
+    "request_type": "bank_change",
+    "amount": 0,
+    "description": "Change bank account routing for recurring payments",
+    "has_supporting_docs": false,
+    "urgency": "high"
+  },
+  {
+    "id": "REQ-1003",
+    "request_type": "refund",
+    "amount": 85,
+    "description": "Refund for digital reproduction no engraving",
+    "has_supporting_docs": true,
+    "urgency": "normal"
+  }
+]
